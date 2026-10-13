@@ -74,3 +74,7 @@ Two more are **off by default for good reasons**: TNT and block entities.
 - [Configuration](Configuration) — every option with its default and range.
 - [Compatibility](Compatibility) — server and client behaviour.
 - [Credits and License](Credits-and-License).
+
+---
+
+Tick Smoothing is by Stalking Dragons, released under the MIT License. It hides the symptoms of low TPS; it does not raise TPS. Pair it with real performance work.
