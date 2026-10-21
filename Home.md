@@ -25,7 +25,7 @@ for profiling, it will make a laggy server feel fine while getting steadily wors
 
 | Minecraft | Loader | Version | Java |
 | --- | --- | --- | --- |
-| 1.21.1 | NeoForge 21.1.249 | 1.0.0 | 21 |
+| 1.21.1 | NeoForge 21.1.259 | 1.0.1 | 21 |
 
 ## At a glance
 
