@@ -1,6 +1,6 @@
 # Getting Started
 
-> Applies to Tick Smoothing 1.0.0 for Minecraft 1.21.1 (NeoForge).
+> Applies to Tick Smoothing 1.0.4 for Minecraft 1.21.1 (NeoForge).
 
 ## Requirements
 
