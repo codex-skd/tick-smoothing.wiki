@@ -1,6 +1,6 @@
 # Safety
 
-> Applies to Tick Smoothing 1.0.4 for Minecraft 1.21.1 (NeoForge).
+> Applies to Tick Smoothing 1.0.4 for Minecraft 1.21.1 and 0.0.0-beta.1 for Minecraft 26.1.2 (NeoForge).
 
 A mod that rescales game timings can cause exactly the problems it is meant to solve. This page is
 about the ones the mod guards against, and the ones it deliberately does not.
